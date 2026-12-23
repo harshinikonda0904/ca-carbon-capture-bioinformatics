@@ -24,13 +24,6 @@ Outputs go to `results/`: `sequences.fasta`, `selection_log.csv`, `properties.cs
 `identity_matrix.csv`, `identity_heatmap.png`, `nj_tree.png`.
 `python ca_analysis.py --demo` runs the code on synthetic sequences to test it.
 
-## Results
-_Fill this in after your real run, using your own numbers._
-- Identity range across sequences: ...
-- Most similar pair: ...
-- Tree observations: ...
-- Property observations: ...
-
 ## Limitations
 - The top search hit may be a different CA class (alpha, beta or gamma), so check `selection_log.csv`.
 - Pairwise-identity trees are approximate. A multiple sequence alignment with maximum-likelihood
